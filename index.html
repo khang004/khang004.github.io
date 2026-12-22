@@ -45,13 +45,8 @@ h2{font-size:1.7rem;margin-bottom:8px}
 </style>
 </head>
 <body>
-<header class="wrap">
-  <a href="index.html">Minh Khang</a>
-  <a href="contact.html">Liên hệ</a>
-</header>
-
 <main class="wrap">
-  <h1>Tải ứng dụng mình làm</h1>
+  <h1>Tất cả ứng dụng</h1>
   <p class="lead">Các công cụ nhỏ cho Windows và cho nhóm làm việc. Chọn ứng dụng bạn cần rồi tải về.</p>
 
   <nav class="dock" aria-label="Danh sách ứng dụng">
@@ -96,14 +91,5 @@ h2{font-size:1.7rem;margin-bottom:8px}
     <div class="art week" aria-hidden="true"><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b></div>
   </article>
 </main>
-
-<audio id="bgAudio" loop preload="none" src="media/audio.mp3"></audio>
-<button id="music" type="button">Bật nhạc</button>
-<script>
-const audio = document.getElementById('bgAudio'), btn = document.getElementById('music');
-btn.onclick = () => audio.paused ? audio.play().catch(console.warn) : audio.pause();
-audio.onplay = () => btn.textContent = 'Tắt nhạc';
-audio.onpause = () => btn.textContent = 'Bật nhạc';
-</script>
 </body>
 </html>
